@@ -1,10 +1,8 @@
 # Swiss Traveler
 
-A multi-page luxury chauffeur website for **Swiss Traveler** — premium private transport and excursion services in the Interlaken region, Bernese Oberland, Switzerland.
+A multi-page luxury chauffeur website for **Swiss Traveler** premium private transport and excursion services in the Interlaken region, Bernese Oberland, Switzerland.
 
 Live-style marketing site with fleet listings, booking flows, and WhatsApp integration. Built with plain HTML, CSS, and JavaScript (no frameworks or build step).
-
-**Repository:** [github.com/AsadAli2k18/Swiss-Traveler](https://github.com/AsadAli2k18/Swiss-Traveler)
 
 ---
 
@@ -121,37 +119,6 @@ To add or edit a vehicle, update `FLEET_VEHICLES` in `fleet-data.js` and add a m
 
 ---
 
-## WhatsApp Integration
-
-Forms send enquiries to WhatsApp instead of a backend API:
-
-| Form            | Script        | WhatsApp number   |
-| --------------- | ------------- | ----------------- |
-| Booking         | `script.js`, `pages.js` | +41 76 609 32 81 |
-| Contact         | `pages.js`    | +41 76 609 32 81 |
-
-Booking number constant in `js/script.js`:
-
-```js
-const WHATSAPP_BOOKING_NUMBER = '41766093281';
-```
-
-Contact and booking logic in `js/pages.js` uses the same number. Change these values if you update the business WhatsApp line.
-
----
-
-## Contact Details (site content)
-
-| Channel   | Value                                      |
-| --------- | ------------------------------------------ |
-| Phone     | +41 78 603 49 93                           |
-| WhatsApp  | +41 76 609 32 81                           |
-| Email     | info@swisstraveler.com                     |
-| Bookings  | bookings@swisstraveler.com                 |
-| Location  | Interlaken Region, Bernese Oberland, Switzerland |
-
----
-
 ## Browser Support
 
 Tested in current versions of Chrome, Firefox, Safari, and Edge. Requires JavaScript enabled for navigation, forms, fleet rendering, and animations.
@@ -166,6 +133,4 @@ This project is provided as-is for the Swiss Traveler brand. All rights to brand
 
 ## Author
 
-**Swiss Traveler** — Luxury transport & excursion service in the Interlaken region.
-
-For questions about this repository, open an issue on [GitHub](https://github.com/AsadAli2k18/Swiss-Traveler/issues).
+**Swiss Traveler** Luxury transport & excursion service in the Interlaken region.
