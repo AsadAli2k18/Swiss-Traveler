@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Swiss Traveler — Transport &amp; excursion service in the Interlaken region. Airport transfers, train station pick-ups and private sightseeing tours.">
+  <title>Swiss Traveler | Premium Luxury Chauffeur Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="Swiss Traveler" class="logo__img">
+      </a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="index.html" class="nav__link active">Home</a></li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="fleet.html" class="nav__link">Fleet</a></li>
+        <li><a href="testimonials.html" class="nav__link">Testimonials</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+        <li class="nav__menu-cta"><a href="booking.html" class="btn btn--primary btn--sm">Book Now</a></li>
+      </ul>
+
+      <a href="booking.html" class="btn btn--primary nav__cta">Book Now</a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1920&q=80"
+          alt="Luxury chauffeur limousine"
+          class="hero__img"
+        >
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__body container">
+        <div class="hero__text reveal">
+          <p class="hero__label">Luxurious</p>
+          <h1 class="hero__title">More than a Luxury on the Road.</h1>
+          <p class="hero__desc">Your reliable transport partner in the Interlaken region.</p>
+        </div>
+
+        <!-- Hero Quick Booking (SwissChauffeur-style) -->
+        <form class="hero-booking reveal" id="hero-booking" novalidate>
+          <div class="hero-booking__row">
+            <div class="hero-booking__field">
+              <label for="hero-pickup">Pickup</label>
+              <input type="text" id="hero-pickup" placeholder="Enter pickup location" required>
+            </div>
+            <div class="hero-booking__field">
+              <label for="hero-dropoff">Drop off</label>
+              <input type="text" id="hero-dropoff" placeholder="Enter destination" required>
+            </div>
+          </div>
+          <label class="hero-booking__check">
+            <input type="checkbox" id="hero-return">
+            <span>Return at the point of pickup</span>
+          </label>
+          <div class="hero-booking__row">
+            <div class="hero-booking__field">
+              <label for="hero-pickup-date">Pickup date</label>
+              <input type="date" id="hero-pickup-date" required>
+            </div>
+            <div class="hero-booking__field">
+              <label for="hero-dropoff-date">Drop off date</label>
+              <input type="date" id="hero-dropoff-date">
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Reserve Chauffeur</button>
+        </form>
+
+        <!-- Hero Stats -->
+        <div class="hero-stats reveal">
+          <div class="hero-stats__item">
+            <strong>50+</strong>
+            <span>top-class cars</span>
+          </div>
+          <div class="hero-stats__item">
+            <strong>10000+</strong>
+            <span>kilometres driven</span>
+          </div>
+          <div class="hero-stats__item">
+            <strong>15+</strong>
+            <span>years of experience</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro Banner -->
+    <section class="intro section">
+      <div class="container intro__inner reveal">
+        <span class="section-tag">Transport &amp; Excursion Service</span>
+        <h2 class="section-title">Premium Chauffeur Services</h2>
+        <p class="intro__subtitle">Airport Transfers, Train Station Pick-up, Private Sightseeing Tours &amp; Local Transportation</p>
+        <p class="intro__text">Enjoy a comfortable, safe and stress-free journey throughout your stay. Available upon request.</p>
+        <div class="intro__actions">
+          <a href="#booking" class="btn btn--primary">Book Now</a>
+          <a href="#about" class="btn btn--ghost">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section section--dark" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__media reveal">
+            <img
+              src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
+              alt="Professional chauffeur service"
+            >
+          </div>
+          <div class="about__content reveal">
+            <span class="section-tag">About Us</span>
+            <h2 class="section-title">Redefining Luxury Travel</h2>
+            <p>Swiss Traveler is your reliable transport partner in the Interlaken region. We provide airport transfers, train station pick-ups, private sightseeing tours and local transportation for visitors throughout the Bernese Oberland.</p>
+            <p>Enjoy a comfortable, safe and stress-free journey. Whether you need an airport transfer, a train station pick-up, or a private excursion to Grindelwald, Lauterbrunnen, Thun or Bern — we are happy to assist you throughout your stay.</p>
+            <ul class="about__values">
+              <li><span>◆</span><div><strong>Discretion</strong><p>Your privacy is our highest priority.</p></div></li>
+              <li><span>◆</span><div><strong>Precision</strong><p>On-time, every time — guaranteed.</p></div></li>
+              <li><span>◆</span><div><strong>Excellence</strong><p>Five-star service from booking to arrival.</p></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fleet -->
+    <section class="fleet section" id="fleet">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Our Fleet</span>
+          <h2 class="section-title">Discover our elite fleet</h2>
+          <p>Each luxury limousine in our fleet is equipped with cutting-edge technology, ensuring the highest standard of comfort and elegance for your journey.</p>
+        </div>
+
+        <div class="fleet__grid" data-fleet-grid data-book-href="#booking" data-book-label="Request Your Chauffeur"></div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services section section--dark" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Services</span>
+          <h2 class="section-title">Unrivaled Luxury and Convenience Await You</h2>
+          <p>Discover a world of unparalleled luxury with our exclusive services, where we go beyond transportation to curate unforgettable experiences.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.8 19H6.2a2 2 0 0 1-2-1.8L3 10a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2l-1.2 7.2a2 2 0 0 1-2 1.8z"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg>
+            </div>
+            <h3>Airport Transfers</h3>
+            <p>Meet-and-greet service with flight monitoring for stress-free arrivals and departures at all major airports.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </div>
+            <h3>Corporate Travel</h3>
+            <p>Executive transportation for business meetings, conferences, and roadshows with absolute professionalism.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Private Chauffeur</h3>
+            <p>Your dedicated chauffeur for hourly or daily hire — ideal for sightseeing, shopping, and leisure travel.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v4M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18"/></svg>
+            </div>
+            <h3>Event Transportation</h3>
+            <p>Coordinated fleet logistics for galas, conferences, and corporate events with seamless group transfers.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>Wedding Chauffeur</h3>
+            <p>Make your special day unforgettable with elegantly decorated luxury vehicles and white-glove service.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3>VIP Services</h3>
+            <p>Exclusive concierge-level service for high-profile clients requiring utmost discretion and security.</p>
+          </article>
+        </div>
+
+        <!-- Featured services banner (SwissChauffeur style) -->
+        <div class="services-featured">
+          <article class="services-featured__card reveal">
+            <h3>Exclusive Concierge Services</h3>
+            <p>Beyond mere transportation, our concierge services are meticulously designed to meet your every need. From securing coveted reservations to arranging exclusive VIP access, we transform your aspirations into experiences.</p>
+          </article>
+          <article class="services-featured__card reveal">
+            <h3>Premier Chauffeur Excellence</h3>
+            <p>Our dedicated chauffeurs embody the pinnacle of sophistication and discretion. With every journey, anticipate a flawless and opulent travel experience marked by unparalleled professionalism.</p>
+          </article>
+        </div>
+
+        <div class="cta-banner reveal">
+          <h3>Elevate journey with unmatched elegance</h3>
+          <p>Select your perfect match from our expansive collection of premier luxury limousines.</p>
+          <a href="#booking" class="btn btn--primary">Request Your Chauffeur</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why section" id="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Why Choose Us</span>
+          <h2 class="section-title">The Swiss Standard</h2>
+        </div>
+        <div class="why__grid">
+          <div class="why-card reveal"><span>01</span><h3>Professional Drivers</h3><p>Licensed, vetted chauffeurs trained in luxury hospitality and defensive driving.</p></div>
+          <div class="why-card reveal"><span>02</span><h3>24/7 Availability</h3><p>Round-the-clock service for early flights, late arrivals, and urgent requests.</p></div>
+          <div class="why-card reveal"><span>03</span><h3>Flight Monitoring</h3><p>Real-time flight tracking ensures your chauffeur is always ready when you land.</p></div>
+          <div class="why-card reveal"><span>04</span><h3>Fixed Pricing</h3><p>Transparent, all-inclusive rates with no hidden fees or surge pricing.</p></div>
+          <div class="why-card reveal"><span>05</span><h3>Luxury Fleet</h3><p>Immaculately maintained vehicles less than two years old, refreshed regularly.</p></div>
+          <div class="why-card reveal"><span>06</span><h3>Privacy &amp; Security</h3><p>NDA-compliant service with encrypted bookings and complete confidentiality.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats section" id="stats">
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stats__item reveal">
+            <span class="stats__num" data-target="5000">0</span><span class="stats__plus">+</span>
+            <span class="stats__label">Clients Served</span>
+          </div>
+          <div class="stats__item reveal">
+            <span class="stats__num" data-target="10000">0</span><span class="stats__plus">+</span>
+            <span class="stats__label">Trips Completed</span>
+          </div>
+          <div class="stats__item reveal">
+            <span class="stats__num" data-target="50">0</span><span class="stats__plus">+</span>
+            <span class="stats__label">Luxury Vehicles</span>
+          </div>
+          <div class="stats__item reveal">
+            <span class="stats__num" data-target="24">0</span><span class="stats__plus">/7</span>
+            <span class="stats__label">Support Available</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section section--dark" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Reviews</span>
+          <h2 class="section-title">Testimonials from our esteemed Guests</h2>
+          <p>Join the exclusive circle of satisfied clients who have indulged in the exceptional service provided by Swiss Traveler.</p>
+        </div>
+
+        <div class="reviews-badge reveal">
+          <strong>Swiss Traveler</strong>
+          <div class="reviews-badge__rating">
+            <span class="stars">★★★★★</span>
+            <span>5.0</span>
+          </div>
+          <small>powered by Google</small>
+        </div>
+
+        <div class="testimonials__slider reveal">
+          <div class="testimonials__track" id="testimonials-track">
+            <article class="testimonial active">
+              <div class="testimonial__stars">★★★★★</div>
+              <blockquote>Best chauffeur service with excellent fleet of cars and professional drivers. The team was very personable, flexible and great. Highly recommend Swiss Traveler service.</blockquote>
+              <footer>
+                <img src="https://i.pravatar.cc/64?img=11" alt="James Whitmore">
+                <div><strong>James Whitmore</strong><span>CEO, Whitmore Holdings</span></div>
+              </footer>
+            </article>
+            <article class="testimonial">
+              <div class="testimonial__stars">★★★★★</div>
+              <blockquote>We booked Swiss Traveler for airport transfers and full day service. Always prompt, the cars were impeccable and their personal service was consistently courteous and professional.</blockquote>
+              <footer>
+                <img src="https://i.pravatar.cc/64?img=5" alt="Sarah Chen">
+                <div><strong>Sarah Chen</strong><span>Business Traveler</span></div>
+              </footer>
+            </article>
+            <article class="testimonial">
+              <div class="testimonial__stars">★★★★★</div>
+              <blockquote>Outstanding service from start to finish! The chauffeur was punctual, professional, and the ride was smooth and luxurious. Impeccably clean vehicle and top-tier comfort.</blockquote>
+              <footer>
+                <img src="https://i.pravatar.cc/64?img=32" alt="Elena Rodriguez">
+                <div><strong>Elena Rodriguez</strong><span>Luxury Travel Concierge</span></div>
+              </footer>
+            </article>
+            <article class="testimonial">
+              <div class="testimonial__stars">★★★★★</div>
+              <blockquote>Flight was delayed three hours — our chauffeur tracked it and was still waiting with a smile. That level of service is rare and deeply appreciated. We will use again!</blockquote>
+              <footer>
+                <img src="https://i.pravatar.cc/64?img=60" alt="David Okonkwo">
+                <div><strong>David Okonkwo</strong><span>Frequent Traveler</span></div>
+              </footer>
+            </article>
+          </div>
+          <div class="testimonials__nav">
+            <button id="prev-testimonial" aria-label="Previous">←</button>
+            <div id="testimonial-dots"></div>
+            <button id="next-testimonial" aria-label="Next">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking section" id="booking">
+      <div class="container">
+        <div class="booking__grid">
+          <div class="booking__info reveal">
+            <span class="section-tag">Reserve Your Chauffeur</span>
+            <h2 class="section-title">Book Your Journey</h2>
+            <p>Complete the form below and our team will confirm your reservation within 30 minutes.</p>
+            <div class="booking__contact">
+              <a href="tel:+41786034993">+41 78 603 49 93</a>
+              <a href="https://wa.me/41766093281" target="_blank" rel="noopener noreferrer">WhatsApp: +41 76 609 32 81</a>
+              <a href="mailto:bookings@swisstraveler.com">bookings@swisstraveler.com</a>
+            </div>
+          </div>
+
+          <form class="booking-form reveal" id="booking-form" novalidate>
+            <div class="form-group">
+              <label for="fullname">Full Name <em>*</em></label>
+              <input type="text" id="fullname" name="fullname" placeholder="John Smith" required>
+              <span class="form-error" id="error-fullname"></span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email <em>*</em></label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                <span class="form-error" id="error-email"></span>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone <em>*</em></label>
+                <input type="tel" id="phone" name="phone" placeholder="+44 7700 900000" required>
+                <span class="form-error" id="error-phone"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pickup">Pickup Location <em>*</em></label>
+                <input type="text" id="pickup" name="pickup" placeholder="Zurich Airport" required>
+                <span class="form-error" id="error-pickup"></span>
+              </div>
+              <div class="form-group">
+                <label for="destination">Destination <em>*</em></label>
+                <input type="text" id="destination" name="destination" placeholder="Grindelwald, Switzerland" required>
+                <span class="form-error" id="error-destination"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date <em>*</em></label>
+                <input type="date" id="date" name="date" required>
+                <span class="form-error" id="error-date"></span>
+              </div>
+              <div class="form-group">
+                <label for="time">Time <em>*</em></label>
+                <input type="time" id="time" name="time" required>
+                <span class="form-error" id="error-time"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="vehicle">Vehicle Type <em>*</em></label>
+              <select id="vehicle" name="vehicle" required data-fleet-vehicle-select>
+                <option value="">Select a vehicle</option>
+              </select>
+              <span class="form-error" id="error-vehicle"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Submit Booking Request</button>
+            <p class="form-success" id="form-success" hidden>Thank you! Your booking request has been received. We will contact you shortly.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section section--dark" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <div class="contact__item">
+              <div class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div><h4>Phone</h4><a href="tel:+41786034993">+41 78 603 49 93</a></div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+              <div><h4>WhatsApp</h4><a href="https://wa.me/41766093281" target="_blank" rel="noopener noreferrer">+41 76 609 32 81</a></div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <div><h4>Email</h4><a href="mailto:info@swisstraveler.com">info@swisstraveler.com</a></div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><h4>Address</h4><address>Interlaken Region<br>Bernese Oberland<br>Switzerland</address></div>
+            </div>
+            <div class="contact__social">
+              <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg></a>
+              <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+              <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="https://wa.me/41766093281" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+            </div>
+          </div>
+          <div class="contact__map reveal">
+            <iframe title="Swiss Traveler Location" src="https://maps.google.com/maps?q=Interlaken+Switzerland&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__about reveal">
+        <p>Swiss Traveler is your reliable transport partner in the Interlaken region. Airport transfers, train station pick-ups, private sightseeing tours and local transportation available upon request.</p>
+      </div>
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="fleet.html">Fleet</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Airport Transfers</a></li>
+            <li><a href="services.html">Corporate Travel</a></li>
+            <li><a href="services.html">Private Chauffeur</a></li>
+            <li><a href="services.html">Wedding Chauffeur</a></li>
+            <li><a href="services.html">VIP Services</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li>Swiss Traveler Ltd</li>
+            <li>Interlaken Region</li>
+            <li>Bernese Oberland, Switzerland</li>
+            <li><a href="tel:+41786034993">+41 78 603 49 93</a></li>
+            <li><a href="https://wa.me/41766093281" target="_blank" rel="noopener noreferrer">WhatsApp: +41 76 609 32 81</a></li>
+            <li><a href="mailto:info@swisstraveler.com">info@swisstraveler.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <strong>Swiss Traveler</strong> 2026 All Rights Reserved</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Cookies Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float (SwissChauffeur style) -->
+  <a href="https://wa.me/41766093281" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contact on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="js/fleet-data.js"></script>
+  <script src="js/fleet-render.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

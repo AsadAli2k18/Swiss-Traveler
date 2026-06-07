@@ -1,0 +1,292 @@
+/* =============================================
+   SWISS TRAVELER — Inner Page Styles
+   Extends style.css (does not override it)
+   ============================================= */
+
+/* Page Hero Banner */
+.page-hero {
+  position: relative;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: calc(var(--header-h) + var(--topbar-h) + 2rem) 1.25rem 4rem;
+  overflow: hidden;
+}
+
+.page-hero__bg {
+  position: absolute;
+  inset: 0;
+}
+
+.page-hero__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.page-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(11, 11, 11, 0.7) 0%,
+    rgba(11, 11, 11, 0.88) 100%
+  );
+}
+
+.page-hero__content {
+  position: relative;
+  z-index: 2;
+}
+
+.page-hero__content .section-tag {
+  margin-bottom: 0.5rem;
+}
+
+.page-hero__content h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 600;
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
+}
+
+.page-hero__content p {
+  color: var(--gray-light);
+  font-size: 0.95rem;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.page-hero__breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+
+.page-hero__breadcrumb a:hover {
+  color: var(--gold);
+}
+
+.page-hero__breadcrumb span {
+  color: var(--gold);
+}
+
+/* Home preview sections on index-like standalone blocks */
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.preview-card {
+  padding: 2rem 1.5rem;
+  background: var(--black-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all var(--ease);
+}
+
+.preview-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.preview-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.preview-card p {
+  font-size: 0.82rem;
+  color: var(--gray-light);
+  margin-bottom: 1rem;
+}
+
+.preview-card a {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.preview-card a:hover {
+  color: var(--gold-light);
+}
+
+/* CTA strip */
+.cta-strip {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+  color: var(--black);
+}
+
+.cta-strip h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  margin-bottom: 0.75rem;
+}
+
+.cta-strip p {
+  margin-bottom: 1.5rem;
+  font-size: 0.92rem;
+  opacity: 0.85;
+}
+
+.cta-strip .btn--primary {
+  background: var(--black);
+  color: var(--white);
+  border-color: var(--black);
+}
+
+.cta-strip .btn--primary:hover {
+  background: var(--black-soft);
+  border-color: var(--black-soft);
+}
+
+/* Contact page form (light section) */
+.contact-page .booking-form {
+  background: var(--white);
+}
+
+.contact-page.section--dark .section-title,
+.contact-page.section--dark .section-tag {
+  /* inherits from parent */
+}
+
+/* Fleet preview row (2 cards) */
+.fleet-preview {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.fleet-preview__more {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+/* Testimonial preview on home-style standalone */
+.testimonial-preview {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.testimonial-preview blockquote {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.testimonial-preview__stars {
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.testimonial-preview footer strong {
+  display: block;
+  font-size: 0.88rem;
+}
+
+.testimonial-preview footer span {
+  font-size: 0.75rem;
+  color: var(--gray);
+}
+
+/* About page extras */
+.about-full__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-full__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+  padding: 2.5rem;
+  background: var(--black);
+  border-radius: var(--radius);
+}
+
+.about-full__stat {
+  text-align: center;
+}
+
+.about-full__stat strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+}
+
+.about-full__stat span {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+
+@media (max-width: 1024px) {
+  .preview-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-full__stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .page-hero { min-height: 260px; padding-bottom: 3rem; }
+
+  .preview-grid,
+  .fleet-preview,
+  .about-full__grid { grid-template-columns: 1fr; }
+
+  .about-full__stats { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 480px) {
+  .about-full__stats { grid-template-columns: 1fr; }
+}
+
+/* Contact form textarea */
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  border: 1px solid #ddd;
+  border-radius: var(--radius);
+  background: var(--off-white);
+  color: var(--black);
+  resize: vertical;
+  transition: border-color var(--ease);
+}
+
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  background: var(--white);
+}
+
+.form-group textarea.error {
+  border-color: #c0392b;
+}
