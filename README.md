@@ -1,22 +1,30 @@
+<div align="center">
+
 # Swiss Traveler
 
-A multi-page luxury chauffeur website for **Swiss Traveler** premium private transport and excursion services in the Interlaken region, Bernese Oberland, Switzerland.
+**Website for a luxury chauffeur service in the Interlaken region of Switzerland.**
 
-Live-style marketing site with fleet listings, booking flows, and WhatsApp integration. Built with plain HTML, CSS, and JavaScript (no frameworks or build step).
+![HTML5](https://img.shields.io/badge/HTML5-D9481F?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
----
+[**Visit the live site**](https://swisstraveler.ch/)
+
+<img src="docs/preview.jpg" width="900" alt="Two vehicles on the Swiss Traveler fleet page">
+
+</div>
+
+Seven pages covering the fleet, services and booking, with enquiries going straight to WhatsApp. Built with plain HTML, CSS and JavaScript, with no framework or build step.
 
 ## Features
 
-- **Multi-page layout** — Home, About, Services, Fleet, Testimonials, Booking, and Contact
-- **17-vehicle fleet** — Mercedes, BMW, Range Rover, Bentley, Rolls-Royce, and more with hourly/daily rates in **CHF**
-- **WhatsApp booking** — Booking and contact forms open WhatsApp with pre-filled messages
-- **Responsive design** — Mobile hamburger menu, floating WhatsApp button, and adaptive layouts
-- **Scroll animations** — Reveal-on-scroll effects, testimonial slider, and animated counters on the home page
-- **Form validation** — Client-side validation for booking and contact forms
-- **Luxury UI** — Black, white, and gold palette inspired by premium chauffeur services
-
----
+- **Multi-page layout**: Home, About, Services, Fleet, Testimonials, Booking, and Contact
+- **17-vehicle fleet**: Mercedes, BMW, Range Rover, Bentley, Rolls-Royce, and more with hourly/daily rates in **CHF**
+- **WhatsApp booking**: Booking and contact forms open WhatsApp with pre-filled messages
+- **Responsive design**: Mobile hamburger menu, floating WhatsApp button, and adaptive layouts
+- **Scroll animations**: Reveal-on-scroll effects, testimonial slider, and animated counters on the home page
+- **Form validation**: Client-side validation for booking and contact forms
+- **Luxury UI**: Black, white, and gold palette inspired by premium chauffeur services
 
 ## Tech Stack
 
@@ -29,8 +37,6 @@ Live-style marketing site with fleet listings, booking flows, and WhatsApp integ
 | Images     | WebP fleet assets, PNG logo & favicon           |
 
 No npm, webpack, or backend server required.
-
----
 
 ## Project Structure
 
@@ -57,8 +63,6 @@ Swiss-Traveler/
         ├── favicon.png
         └── fleet-*.webp      # One image per vehicle (17 files)
 ```
-
----
 
 ## Getting Started
 
@@ -89,8 +93,6 @@ Upload all files to any static host (GitHub Pages, Netlify, Vercel, cPanel, etc.
 
 For **GitHub Pages**, enable Pages from the `main` branch root folder in repository settings.
 
----
-
 ## Pages
 
 | Page            | File               | Description                                      |
@@ -102,8 +104,6 @@ For **GitHub Pages**, enable Pages from the `main` branch root folder in reposit
 | Testimonials    | `testimonials.html`| Client reviews slider                            |
 | Book Now        | `booking.html`     | Full booking form                                |
 | Contact         | `contact.html`     | Contact details, map, enquiry form               |
-
----
 
 ## Fleet & Pricing
 
@@ -117,20 +117,10 @@ Vehicle data lives in `js/fleet-data.js`. Each entry includes:
 
 To add or edit a vehicle, update `FLEET_VEHICLES` in `fleet-data.js` and add a matching image in `assets/images/`.
 
----
-
 ## Browser Support
 
 Tested in current versions of Chrome, Firefox, Safari, and Edge. Requires JavaScript enabled for navigation, forms, fleet rendering, and animations.
 
----
+## Rights
 
-## License
-
-This project is provided as-is for the Swiss Traveler brand. All rights to branding, copy, and assets belong to the project owner unless stated otherwise.
-
----
-
-## Author
-
-**Swiss Traveler** Luxury transport & excursion service in the Interlaken region.
+The Swiss Traveler name, copy and images belong to their owner.
